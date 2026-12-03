@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="ar" dir="rtl" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>أثر طيّب | صدقة جارية ودعاء لثلاثة أرواح</title>
+<meta name="description" content="«أثر طيّب»: موقع تذكاري إسلامي للدعاء لثلاثة من المتوفين، وقرآن وأذكار وأبواب للصدقة الجارية. تبقى الآثار وإن غاب أصحابها.">
+<meta property="og:title" content="أثر طيّب">
+<meta property="og:description" content="تبقى الآثار وإن غاب أصحابها. ادعُ لهم وشارك في الخير.">
+<meta property="og:type" content="website"><meta property="og:locale" content="ar_AR">
+<meta name="theme-color" content="#F5F0E7">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="nav"><div class="wrap">
+  <a class="brand" href="#top">أثر طيّب</a>
+  <nav aria-label="التنقل الرئيسي"><ul>
+    <li><a href="#people">أصحاب الذكرى</a></li><li><a href="#quran">القرآن</a></li><li><a href="#duas">الدعاء والأذكار</a></li><li><a href="#charity">الصدقة الجارية</a></li><li><a href="#memories">بقي الأثر</a></li>
+  </ul></nav>
+  <button class="iconbtn" id="themeBtn" aria-label="تبديل الوضع الليلي" title="الوضع الليلي">☾</button>
+</div></header>
+
+<main id="top">
+<section class="hero">
+  <div class="hero-bg" id="heroBg"></div>
+  <div class="wrap"><div class="arch reveal">
+    <div class="logo" data-s="site_name">أثر طيّب</div>
+    <div class="verse" data-s="hero_verse">وَبَشِّرِ الصَّابِرِينَ</div>
+    <p class="lead" data-s="hero_text">ثلاثة أرواح غابت عن أعيننا، وبقي أثرها في قلوبنا، نسأل الله أن يجعل هذا العمل بابًا للخير والدعاء لهم، وأن يتقبل كل عمل صالح يُهدى ثوابه إليهم.</p>
+    <div class="slogan" data-s="tagline">تبقى الآثار وإن غاب أصحابها</div>
+    <div class="btns"><a class="btn primary" href="#people" data-ev="cta_people">اكتشف أصحاب الذكرى</a><a class="btn" href="#charity" data-ev="cta_charity">ساهم في الخير</a></div>
+  </div></div>
+</section>
+
+<section class="block" id="people"><div class="wrap">
+  <div class="sec-head reveal"><h2>أصحاب الذكرى</h2><p>اضغط على الصورة لعرضها، وعلى الاسم لفتح قسمه الخاص.</p><div class="divider"></div></div>
+  <div class="people" id="peopleGrid"></div>
+  <div id="personPanel"></div>
+</div></section>
+
+<section class="block" id="quran"><div class="wrap">
+  <div class="sec-head reveal"><h2>القرآن الكريم</h2><p>نص المصحف بالرسم العثماني (مصدر النص: مشروع تنزيل Tanzil)، وتلاوة بصوت الشيخ مشاري العفاسي.</p><div class="divider"></div></div>
+  <div class="quran-shell reveal">
+    <div class="q-top">
+      <input id="qSearch" type="search" placeholder="ابحث عن سورة بالاسم أو الرقم" aria-label="بحث عن سورة">
+      <label for="qSize" class="note" style="margin:0">حجم الخط</label>
+      <button class="small-btn" id="qMinus" aria-label="تصغير الخط">أ-</button>
+      <button class="small-btn" id="qPlus" aria-label="تكبير الخط">أ+</button>
+      <button class="small-btn" id="qNight" aria-pressed="false">وضع القراءة الليلي</button>
+    </div>
+    <div class="q-body"><div class="q-list" id="qList" role="list"></div><div class="q-read" id="qRead"><div class="empty">اختر سورة من الفهرس.</div></div></div>
+    <div class="q-controls">
+      <button class="small-btn" id="qPrev">السورة السابقة</button>
+      <audio id="qAudio" controls preload="none" aria-label="تلاوة السورة"></audio>
+      <button class="small-btn" id="qNext">السورة التالية</button>
+    </div>
+  </div>
+</div></section>
+
+<section class="block" id="duas"><div class="wrap">
+  <div class="sec-head reveal"><h2>الدعاء والأذكار</h2><p>أدعية مأثورة للمتوفين وأذكار اليوم، وتستطيع أن تكتب دعاءً يُنشر بعد مراجعته.</p><div class="divider"></div></div>
+  <div class="tabs" role="tablist" id="duaTabs"></div>
+  <div class="book reveal"><div class="page" id="duaList"></div></div>
+  <div class="btns" style="margin-top:26px"><button class="btn primary" id="writeDua">اكتب دعاءً</button></div>
+  <h3 style="text-align:center;margin:44px 0 18px;color:var(--accent)">أدعية الزوار</h3>
+  <div class="mem-grid" id="duaWall"></div>
+</div></section>
+
+<section class="block" id="charity"><div class="wrap">
+  <div class="sec-head reveal"><h2>الصدقة الجارية وأبواب الخير</h2><p>أبواب تُهدى بإذن الله ثوابها إليهم. يتم التبرع عبر الجهة الخيرية مباشرة؛ الموقع لا يجمع أموالًا ولا يعرض أرقام تبرعات.</p><div class="divider"></div></div>
+  <div class="cards3" id="charityGrid"></div>
+</div></section>
+
+<section class="block" id="memories"><div class="wrap">
+  <div class="sec-head reveal"><h2>بقي الأثر</h2><p>كلمة طيبة، أو موقف جميل، أو ذكرى تحب أن تبقى. تُنشر بعد موافقة المسؤول.</p><div class="divider"></div>
+  <div class="btns" style="margin-top:18px"><button class="btn primary" id="writeMem">اكتب ذكرى</button></div></div>
+  <div class="mem-grid" id="memGrid"></div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <div class="sharebar"><button class="btn" id="shareBtn">شارك الموقع</button><button class="btn" id="copyBtn">انسخ الرابط</button></div>
+  <p data-s="footer_text">اللهم اجعل هذا الأثر نورًا لهم، واجعل كل دعاء وكل عمل خير سببًا في رحمتك ورضوانك.</p>
+  <div class="note">أثر طيّب</div>
+</div></footer>
+
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="عرض الصورة"><button class="close" data-close aria-label="إغلاق">✕</button><div class="lb-inner" id="lbInner"></div></div>
+<div class="dialog" id="dialog" role="dialog" aria-modal="true"><button class="close" data-close aria-label="إغلاق">✕</button><div class="dlg" id="dlgInner"></div></div>
+<div class="toast" id="toast" role="status"></div>
+<script src="config.js"></script><script src="api.js"></script><script src="duas.js"></script><script src="app.js"></script>
+</body></html>
